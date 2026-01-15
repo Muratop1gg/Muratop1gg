@@ -19,6 +19,7 @@ I am a second-year student at Peter the Great St. Petersburg Polytechnic Univers
 
 #### WEB Frameworks and libraries:
 - **NodeJS** (Typescript)
+- **NextJS** (Typescript)
 - **Django** (Python)
 - **FastAPI** (Python)
 - **Appwrite** (TypeScript)
