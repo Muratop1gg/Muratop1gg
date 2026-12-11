@@ -1,4 +1,4 @@
-# Hi, I'm Andrey Muravyov 👋
+# Hi, I'm Andrei Muravev 👋
 
 **QA Engineer (Middle) · Full-stack tinkerer · Self-hoster**
 
