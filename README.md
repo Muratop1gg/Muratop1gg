@@ -83,5 +83,5 @@ Most of my current work is closed-source, so there is little public code for now
 ## 📫 Contact
 
 [![GitHub](https://img.shields.io/badge/GitHub-Muratop1gg-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Muratop1gg)
-[![Telegram](https://img.shields.io/badge/Telegram-%40YOUR__USERNAME-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/YOUR_USERNAME)
+[![Telegram](https://img.shields.io/badge/Telegram-%40Muratop1gg-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/andreymuraoff)
 [![Email](https://img.shields.io/badge/Email-andreymur2008200430%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andreymur2008200430@gmail.com)
