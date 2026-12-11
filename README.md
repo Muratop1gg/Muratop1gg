@@ -1,56 +1,87 @@
-# Андрей Муравьев | Andrey Muravyov
+# Hi, I'm Andrey Muravyov 👋
 
-I am a second-year student at Peter the Great St. Petersburg Polytechnic University, specializing in radio engineering at the Institute of Electronics and Telecommunications.
+**QA Engineer (Middle) · Full-stack tinkerer · Self-hoster**
 
-### Skills and Experience
+I work as a QA engineer at **Rostelecom**, mostly doing manual testing and writing automated tests for Java backends and web frontends. Outside of work I build things in Go, Rust, TypeScript and Java, and run my own services on a home Ubuntu server.
 
-#### Programming Languages:
-- **C/C++**: Developed Telegram bots 🤖, desktop applications 💻, and programmed STM32 and ESP32 microcontrollers.
-- **Python**: Developed Telegram bots 🤖, parsers 🕸️, and worked with libraries such as Pygame, NumPy, Pandas, PyTorch. Experienced with Jupyter 📓
-- **C#**: Developed console utilities for working with microcontrollers and desktop applications using WinUI3 🛠️.
-- **JavaScript/TypeScript**: Developed applications using React ⚛️.
-- **HTML/CSS**: Worked on web page layouts 🌐.
+![Role](https://img.shields.io/badge/Role-QA%20Middle-2ea44f?style=for-the-badge)
+![Since](https://img.shields.io/badge/Rostelecom-since%20Nov%202025-7700ff?style=for-the-badge)
 
-#### Databases:
-- **MongoDB** 🍃
-- **SQL** 🗃️
-- **SQLite** 🗄️
-- **PostgreSQL** 🐘
+---
 
-#### WEB Frameworks and libraries:
-- **NodeJS** (Typescript)
-- **NextJS** (Typescript)
-- **Django** (Python)
-- **FastAPI** (Python)
-- **Appwrite** (TypeScript)
-- **React** (TypeScript)
-- **Tailwind** (CSS based UI Lib)
-- **ShadcnUI** (React based UI Lib)
+## 🧪 Testing & QA
 
-#### GameDev:
-- Developed and maintained plugins for Minecraft **Spigot** core 🛠️.
-- Contributed to the development of the [Bedwars1058](https://github.com/andrei1058/BedWars1058) plugin 🛡️.
+Manual testing is my main day-to-day work. I also write automated tests for backends and UIs.
 
-### Current Interests:
-Recently, I have been focusing on frontend development and continuously expanding my knowledge and skills in this field 🌟. Also, I'm learning Java language.
+![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Selenide](https://img.shields.io/badge/Selenide-DD344C?style=for-the-badge&logo=selenium&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-### Projects
+## 🛠️ Tech Stack
 
-#### Telegram Bots:
-- [Location based Weather Telegram Bot](https://github.com/Akselevich/code_dealers/tree/main/code_dealers/03_tgbot): Telegram bot based on [Tgbot-cpp](https://github.com/reo7sp/tgbot-cpp.git) and [Boost](https://www.boost.org/) libraries.
-- [Polyhelper](https://github.com/Muratop1gg/Polyhelper): Telegram based Assistant for students of Polytechnical University.
+**Languages**
 
-#### Web Apps:
-- [Andamic Webpage](https://muratop1gg.github.io/andamic_website/) (beta): Webpage for an "Andamic" EDM and POP Artist 🎵, based on react & typescript.
-- [YIB Website](https://muratop1gg.github.io/yib/) (beta): A website for downloading software & manuals for devices of my production such as laboratory power supply unit: YIB 4510AC ⚡
-- [StudentProjectHub](https://www.studentprojecthub.ru) (beta): A platform for interaction between students and potential customers, where customers can post topics for projects, and students can join together and perform them 🤝.
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Scala](https://img.shields.io/badge/Scala-DC322F?style=flat-square&logo=scala&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
-#### Microcontroller based devices:
+**Backend**
 
-- [YIB 4510AC](https://muratop1gg.github.io/yib/docs/4510ac): AC/DC Laboratory power supply unit with 600W Power and many features such as OCP, Basic Oscilloscope, OTA updates and controlling.
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-### Contact Me
-- [Email](mailto:andreymur2008200430@gmail.com) 📧
-- [GitHub](https://github.com/Muratop1gg) 🐙
+**Frontend & Apps**
 
-Thank you for visiting my profile! 😊
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logo=shadcnui&logoColor=white)
+
+**Databases**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+**Embedded**
+
+![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+
+## 🚢 DevOps & Self-Hosting
+
+I run my own services on an Ubuntu server with an RTX 3090. Each app lives in its own Docker Compose stack, and a host Nginx routes traffic by domain.
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+## 📦 Projects
+
+Most of my current work is closed-source, so there is little public code for now.
+
+- **avtools** and its server: private projects.
+
+## 🌱 Currently Learning
+
+- 🦀 **Rust**, in more depth. So far I've used it only for the basics, inside a Tauri app.
+- 🧪 Deeper test automation: more coverage on both backend and UI.
+
+## 📫 Contact
+
+[![GitHub](https://img.shields.io/badge/GitHub-Muratop1gg-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Muratop1gg)
+[![Telegram](https://img.shields.io/badge/Telegram-%40YOUR__USERNAME-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/YOUR_USERNAME)
+[![Email](https://img.shields.io/badge/Email-andreymur2008200430%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andreymur2008200430@gmail.com)
